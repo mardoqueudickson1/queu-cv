@@ -32,7 +32,7 @@ const Index = () => {
           <main>
             <Hero onGetStarted={() => setShowBuilder(true)} />
             <Features />
-            
+
             {/* CTA Section */}
             <section className="section-padding bg-primary text-primary-foreground">
               <div className="container text-center">
@@ -54,7 +54,7 @@ const Index = () => {
                     whileTap={{ scale: 0.98 }}
                     className="btn-gradient px-8 py-4 rounded-xl text-lg font-semibold"
                   >
-                    Começar Agora — É Grátis
+                    Começar Agora, é Grátis
                   </motion.button>
                 </motion.div>
               </div>
@@ -64,7 +64,7 @@ const Index = () => {
             <footer className="py-8 bg-background border-t border-border">
               <div className="container text-center text-muted-foreground">
                 <p className="text-sm">
-                  © {new Date().getFullYear()} ProCV Builder. Feito com ❤️ para ajudar você a conquistar sua vaga.
+                  © {new Date().getFullYear()} QueuCV | Feito com amor para ajudar você a conquistar sua vaga.
                 </p>
               </div>
             </footer>

@@ -118,7 +118,7 @@ const Hero = ({ onGetStarted }: HeroProps) => {
             className="mt-16 grid grid-cols-3 gap-8 max-w-md mx-auto"
           >
             {[
-              { value: "10k+", label: "Currículos criados" },
+              { value: "100%", label: "Grátis" },
               { value: "6", label: "Templates pro" },
               { value: "PDF", label: "Exportação grátis" },
             ].map((stat, index) => (
