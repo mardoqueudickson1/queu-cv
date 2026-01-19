@@ -64,8 +64,18 @@ const Index = () => {
             <footer className="py-8 bg-background border-t border-border">
               <div className="container text-center text-muted-foreground">
                 <p className="text-sm">
-                  © {new Date().getFullYear()} QueuCV | Feito com amor para ajudar você a conquistar sua vaga.
+                  © {new Date().getFullYear()} QueuCV | Desenvolvido por{" "}
+                  <a
+                    href="https://mardoqueudickson.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-blue-500 transition"
+                  >
+                    Mardoqueu Dickson
+                  </a>
+                  , com amor para ajudar você a conquistar sua vaga.
                 </p>
+
               </div>
             </footer>
           </main>

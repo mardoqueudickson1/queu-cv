@@ -64,7 +64,7 @@ const PersonalInfoForm = ({ data, onChange }: PersonalInfoFormProps) => {
               id="phone"
               value={data.phone}
               onChange={(e) => handleChange("phone", e.target.value)}
-              placeholder="(11) 99999-9999"
+              placeholder="+244 999 999 999"
               className="pl-10 input-elegant"
             />
           </div>
@@ -78,7 +78,7 @@ const PersonalInfoForm = ({ data, onChange }: PersonalInfoFormProps) => {
               id="location"
               value={data.location}
               onChange={(e) => handleChange("location", e.target.value)}
-              placeholder="São Paulo, SP"
+              placeholder="Cazenga, Luanda"
               className="pl-10 input-elegant"
             />
           </div>
