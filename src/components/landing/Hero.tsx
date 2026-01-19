@@ -11,7 +11,7 @@ const Hero = ({ onGetStarted }: HeroProps) => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
-      <div 
+      <div
         className="absolute inset-0 z-0"
         style={{
           backgroundImage: `url(${heroBg})`,
@@ -39,7 +39,7 @@ const Hero = ({ onGetStarted }: HeroProps) => {
       <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
@@ -49,7 +49,7 @@ const Hero = ({ onGetStarted }: HeroProps) => {
             <span className="text-sm font-medium text-primary-foreground/90">
               Sem cadastro necessário
             </span>
-          </motion.div>
+          </motion.div> */}
 
           {/* Headline */}
           <motion.h1
